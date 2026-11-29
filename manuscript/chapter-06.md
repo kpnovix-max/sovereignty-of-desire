@@ -529,9 +529,13 @@ The longer the contest continued, the more the bow seemed to grow. It was no lon
 
 She glanced at the Brahmin terraces, where men had begun standing on benches to see. She saw cloth, hair, raised arms, faces turning towards the arena. Nothing distinguished one stranger from another. She wondered whether any of them had come because of her, rather than the food or the spectacle. The thought pleased her. Then she thought of returning to her chamber unmarried and found that she could not bear it.
 
-Elsewhere, in a room whose walls had once been whitewashed, a woman sat with a bundle tied and retied beside her. She had refused to attend the gathering. A court that welcomed thousands of strangers might still contain one old servant who remembered the face of a Kuru queen. A single recognition would end their concealment before they knew whether the contest could help them.
+***
 
-She had arranged their few possessions in the order they would be carried if they had to leave at once. Water first. Cloth next. A small packet of grain. She checked the knot, loosened it, checked it again. The sounds from the distant enclosure came faintly across the city, sometimes cheers, sometimes a roar that could mean triumph or mockery. Each time she stopped moving and listened.
+In another part of Kampilya, far from the royal enclosure, Kunti sat in a room whose walls had once been whitewashed, a bundle tied and retied beside her.
+
+She had remained behind at the modest dwelling where she and her sons had found shelter. She had refused to accompany them to the gathering. A court that welcomed thousands of strangers might still contain one old servant who remembered the face of a Kuru queen. A single recognition would end their concealment before they knew whether the contest could help them.
+
+She had arranged their few possessions in the order they would be carried if they had to leave at once. Water first. Cloth next. A small packet of grain. She checked the knot, loosened it, checked it again. From time to time, the noise of the distant gathering carried across the rooftops, too faint for her to distinguish celebration from protest. Each time she stopped moving and listened.
 
 Perhaps the boy would win. She knew what his hands could do. She had seen the marks those hands had carried home. A victory might return her sons to the notice of kings, might restore the language of inheritance and rank that had been stolen from them. She imagined receiving visitors again, commanding a household, hearing her eldest addressed as a prince. The thought warmed her so suddenly that she felt ashamed of her excitement.
 
@@ -583,7 +587,7 @@ And if the two archers were to turn their weapons upon one another, neither woul
 
 She rose and went to the doorway.
 
-She could see nothing of the enclosure from there.
+Beyond it lay a narrow street, the walls of neighbouring dwellings and, above their roofs, the pale afternoon sky. Somewhere beyond all of that, her sons were standing among kings.
 
 After a while she returned to the bundle.
 
@@ -593,7 +597,9 @@ She folded the cloth again.
 
 She did not wonder what sort of young woman might emerge from the contest as a bride. She did not picture a daughter-in-law's face or ask whether the girl would be frightened to enter a family living in concealment. Her thoughts ran along older, harder channels: danger, recognition, alliances, the restoration of her sons. Marriage was a door. She was thinking about what lay beyond it.
 
-A shout came from the direction of the arena. She rose so quickly that the bundle fell apart. For a moment she was certain it meant victory. A moment later she was certain it meant disaster. She knelt to gather the cloth and discovered that her hands were trembling.
+A distant roar rose above the ordinary sounds of the street. She rose so quickly that the bundle fell apart. For a moment she was certain it meant victory. A moment later she was certain it meant disaster. She knelt to gather the cloth and discovered that her hands were trembling.
+
+***
 
 When Duryodhana's name was called, the Kuru delegation rose almost as one.
 
