@@ -1528,6 +1528,22 @@ Lined with cloth.
 
 Protected as well as they could manage.
 
+Before the woman wrapped the child, Pritha placed two small gold earrings beside him.
+
+She had commissioned them during the months when she had been obliged to remain within the quieter rooms of the household. An elderly goldsmith had made them to her instructions: two slender leaves curling towards one another, their stems joined by a tiny bead of gold.
+
+She had rejected his first design and corrected the second herself.
+
+She knew every detail of them.
+
+She had imagined fastening them to the child's ears when he was old enough.
+
+Now she placed them beside his head.
+
+She wanted him to have something beautiful.
+
+Something that would have been his if she had been permitted to keep him.
+
 The woman had assured her that someone would find him.
 
 Pritha had demanded to know how she could be certain.
@@ -1609,6 +1625,130 @@ Years later, she would look at her five sons and tell herself that every sacrifi
 Sometimes she believed it.
 
 Sometimes, in the dark, she remembered the basket.
+
+She had been sitting among the women of the royal household on the afternoon when her past returned to her.
+
+Drona had arranged an exhibition of the princes' accomplishments. The people of Hastinapura had gathered in their thousands, and the royal terraces were crowded with women dressed in their finest clothes, each prepared to admire the achievements of the sons of her household.
+
+Kunti had watched Arjuna with an almost unbearable pride.
+
+She knew something of what those accomplishments had cost him. She had seen the bruises, the exhaustion, the small injuries he attempted to conceal from her. Now men who had scarcely noticed him as a child were rising from their seats to applaud him.
+
+She had wanted the afternoon never to end.
+
+Then another young man entered the enclosure.
+
+He was broad across the shoulders, beautifully proportioned, with the unhurried confidence of someone accustomed to the obedience of his own body. He carried a bow and announced that he could accomplish everything Arjuna had accomplished.
+
+Kunti had disliked him immediately.
+
+She disliked the interruption. She disliked the ease with which he drew the attention of the assembly away from her son.
+
+And then she saw the gold at his ears.
+
+From where she sat, she could not distinguish the workmanship. But something about their shape disturbed her.
+
+She leaned forward.
+
+When the young man approached the royal terraces to acknowledge the assembled elders, she saw them more clearly.
+
+Two slender leaves.
+
+Their stems joined by a small bead of gold.
+
+She knew the design.
+
+For several moments she could hear nothing of what was being said around her.
+
+She told herself that goldsmiths repeated their work. That another woman might have commissioned something similar. That the child she had placed upon the water might have died before the basket reached another village.
+
+Then the young man turned towards Arjuna and challenged him.
+
+Kunti felt suddenly unwell.
+
+A woman beside her asked whether she required water.
+
+She nodded.
+
+By the time she recovered sufficiently to follow the proceedings, questions were being asked about the stranger's birth.
+
+He was not a prince.
+
+He was the son of a man who served the royal household as a charioteer.
+
+Men who had applauded his skill moments earlier now questioned his right to challenge a son of Pandu.
+
+Kunti watched his face.
+
+She recognised the humiliation, although she could not have explained why it affected her so deeply.
+
+Then Duryodhana rose.
+
+If a kingdom was what the young man required in order to be considered worthy, he would give him one.
+
+Before the afternoon was over, the stranger had been proclaimed king of Anga.
+
+His name was Karna.
+
+Kunti remembered the name.
+
+During the weeks that followed, she made enquiries.
+
+Carefully.
+
+Separately.
+
+Never allowing any one person to understand the purpose of all her questions.
+
+She learned that the charioteer's name was Adhiratha and that his wife was called Radha. She learned that the couple had raised a child who had not been born to them.
+
+Eventually, through a woman familiar with their household, she learned how the child had come to them.
+
+A basket.
+
+A river.
+
+A pair of gold earrings which Radha had kept until the boy was old enough to wear them.
+
+She asked about the year.
+
+She asked about the season.
+
+When the answers came, she asked no further questions.
+
+She had found him.
+
+For several days afterwards, she imagined sending for him.
+
+She imagined him entering her rooms. She imagined asking him to sit beside her. She imagined telling him that the earrings had been made before he was born, that she had held him, that she had kissed his forehead before placing him upon the water.
+
+Then she imagined the questions he would ask.
+
+She imagined her other sons learning the answers.
+
+She imagined the conversations in the royal household, the calculations of men who concerned themselves with inheritance, and the pleasure her enemies would take in discovering that the widow of Pandu had concealed a child born before her marriage.
+
+And she thought of Radha.
+
+The woman who had fed him.
+
+The woman who had watched him grow.
+
+The woman he called his mother.
+
+What right had she to enter that household now?
+
+It was a reasonable question.
+
+It was also a convenient one.
+
+Kunti did not send for him.
+
+But thereafter, whenever news arrived concerning the king of Anga, she listened.
+
+And whenever she heard men speak of his devotion to Duryodhana, she remembered that afternoon in Hastinapura.
+
+Whatever else she might one day think of the son of Dhritarashtra, she could not forget what he had done for hers.
 
 The following morning, Kunti woke before dawn.
 
@@ -2356,35 +2496,29 @@ She did not visit it often.
 
 When she did, she visited alone.
 
-Sometimes she wondered whether the boy had survived.
+Sometimes she wondered what Karna was doing.
 
-Sometimes she imagined him grown.
+Whether he was happy.
 
-Tall.
+Whether he laughed easily in the company of his friends.
 
-Strong.
+Whether he had inherited any of her peculiarities without knowing where they came from.
 
-Perhaps handsome.
+She wondered what sort of woman Radha was.
 
-Perhaps married.
+Whether she worried when he travelled.
 
-Perhaps a father.
-
-She wondered whether he had inherited her eyes.
-
-Whether he laughed easily.
-
-Whether he had been loved.
+Whether she understood how fortunate she was to have raised such a son.
 
 Then she would stop.
 
 Because the questions led nowhere useful.
 
-She had five sons.
+She had five sons who knew her as their mother.
 
-Five living sons.
+Five sons who needed her.
 
-They needed her. The past could not be changed.
+The past could not be changed.
 
 The future could.
 
@@ -2603,6 +2737,22 @@ She turned back to the merchant.
 The merchant began naming kingdoms.
 
 Kunti listened.
+
+“The Kurus?”
+
+“Naturally. It would be a considerable insult to Hastinapura if they were not invited.”
+
+“And Anga?”
+
+“Anga too, I believe.”
+
+“Do you know whether their kings intend to attend?”
+
+The merchant shook his head.
+
+“The invitations have gone out, lady. I cannot tell you who will accept them.”
+
+Kunti nodded.
 
 She asked questions.
 
@@ -3450,11 +3600,37 @@ Yudhishthira shook his head.
 
 Kunti smiled.
 
+They walked a little further before Bhima spoke again.
+
+“Mother, do you think our cousins will be there?”
+
+“I expect so.”
+
+“Good.”
+
+She turned towards him.
+
+“There must be no quarrels.”
+
+“I was only asking.”
+
+“And I am only reminding you.”
+
+Bhima smiled.
+
+She knew that smile.
+
+“We are not going to Panchala to settle what happened at Varanavata,” she said. “We are going there to secure a future. You must all remember the difference.”
+
+Yudhishthira nodded.
+
 The road stretched beyond the fields. Beyond the fields, the sun was rising.
 
 Its light touched the tops of the trees.
 
 Kunti watched it for a moment.
+
+If Duryodhana came to Panchala, she thought, it was unlikely that he would come without the king of Anga.
 
 She remembered another morning.
 
@@ -3464,15 +3640,19 @@ A basket moving upon dark water.
 
 A child she had chosen not to keep.
 
-She wondered, briefly, whether he had grown strong.
+Soon, perhaps, the five men walking beside her would stand in the same enclosure as their eldest brother.
+
+They would not know him as such.
+
+He would not know them as such.
+
+She alone would understand what she had brought together.
 
 Then Bhima said something foolish.
 
 Arjuna laughed.
 
 Kunti turned towards them.
-
-And the memory passed.
 
 She had five sons beside her.
 

@@ -209,6 +209,38 @@ Beside him Balarama said, “The princess is magnificent.”
 
 Krishna did not answer. The man in the crowd had already vanished behind a taller spectator. Krishna could see the place where he had stood, but not his face.
 
+Dhrishtadyumna began introducing the royal guests.
+
+Jarasandha of Magadha received the acknowledgement of the assembly with the solemnity of a man accustomed to being acknowledged. Shishupala of Chedi rose to considerable applause. Shalya of Madra smiled broadly and lifted a hand towards the terraces.
+
+Then came the princes of the Kuru household.
+
+Duryodhana, son of Dhritarashtra.
+
+His brothers rose with him.
+
+Shyama thought him a particularly impressive man. There was something magnificent about his shoulders and something rather entertaining about the confidence with which he accepted the admiration of the crowd.
+
+Beside him stood another man.
+
+Karna, king of Anga.
+
+He was taller than she had expected, and when he turned towards the assembly the gold at his ears caught the sunlight.
+
+She liked his face.
+
+She liked the ease with which he stood among the princes, as though he had long ago ceased to concern himself with whether he belonged there.
+
+Duryodhana said something to him. Karna laughed.
+
+Shyama smiled.
+
+She had scarcely begun examining the possibilities and was already regretting that there could be only one winner.
+
+The introductions continued. Among the distinguished warriors was Ashwatthama, son of Drona, whose name was received with the respect accorded to both his own accomplishments and those of his father.
+
+At last Dhrishtadyumna returned to the centre of the enclosure.
+
 The first contestant was being called.
 
 ***
@@ -503,35 +535,221 @@ She had arranged their few possessions in the order they would be carried if the
 
 Perhaps the boy would win. She knew what his hands could do. She had seen the marks those hands had carried home. A victory might return her sons to the notice of kings, might restore the language of inheritance and rank that had been stolen from them. She imagined receiving visitors again, commanding a household, hearing her eldest addressed as a prince. The thought warmed her so suddenly that she felt ashamed of her excitement.
 
-Then another possibility: perhaps the rules would exclude a Brahmin. Perhaps the princes would recognise the brothers. Perhaps the whole gathering would turn against them. She pictured the roads out of Kampilya, which gates might remain open after sunset, where they could buy food without drawing attention. She folded the cloth again.
+Then another possibility: perhaps the rules would exclude a Brahmin.
+
+Or perhaps the princes would recognise the brothers.
+
+She knew who had arrived in Kampilya. Her sons had brought her the names over the preceding days, sometimes with excitement, sometimes with a seriousness that required no explanation.
+
+Duryodhana was there.
+
+His brothers were there.
+
+The king of Anga was there.
+
+She had listened to Bhima speak of their cousins with a scarcely concealed eagerness, and she had reminded him again that they had come to Panchala for a marriage, not a reckoning.
+
+But what if a reckoning came to them?
+
+The men she believed had intended to burn her children alive were sitting within sight of those same children.
+
+And she had encouraged them to go.
+
+She could have forbidden it. She could have gathered their possessions and taken them to another village, where they might have remained safe for another month, perhaps another year.
+
+But she had not raised the sons of Pandu to spend their lives asking strangers for food.
+
+Then there was Karna.
+
+Of all the men assembled in the enclosure, he was perhaps the one whose skill she had the greatest reason to fear.
+
+She wanted Arjuna to defeat him.
+
+She had no difficulty admitting that to herself.
+
+Yet she remembered the afternoon when Duryodhana had made Karna a king, and the happiness she had felt watching a son she could not acknowledge receive the dignity she had never been able to give him.
+
+She did not know whether Karna had known what was intended for them at Varanavata.
+
+She had sometimes tried to decide which answer she feared more.
+
+Now her sons were competing for the same woman.
+
+If Arjuna failed, their prospects might disappear.
+
+If he succeeded, their enemies might recognise him.
+
+And if the two archers were to turn their weapons upon one another, neither would understand what he was doing.
+
+She rose and went to the doorway.
+
+She could see nothing of the enclosure from there.
+
+After a while she returned to the bundle.
+
+She pictured the roads out of Kampilya, which gates might remain open after sunset, where they could buy food without drawing attention.
+
+She folded the cloth again.
 
 She did not wonder what sort of young woman might emerge from the contest as a bride. She did not picture a daughter-in-law's face or ask whether the girl would be frightened to enter a family living in concealment. Her thoughts ran along older, harder channels: danger, recognition, alliances, the restoration of her sons. Marriage was a door. She was thinking about what lay beyond it.
 
 A shout came from the direction of the arena. She rose so quickly that the bundle fell apart. For a moment she was certain it meant victory. A moment later she was certain it meant disaster. She knelt to gather the cloth and discovered that her hands were trembling.
 
-The final announced royal contestant failed.
+When Duryodhana's name was called, the Kuru delegation rose almost as one.
 
-For a while nobody moved.
+He walked into the enclosure with the confidence of a man who had rarely encountered an object too heavy for him.
 
-Drupada heard the turning target above the basin. He had once loved that sound. It was the sound of a problem being made precise, of a world obeying the design of a mind. Now it sounded like a wheel turning in an empty house.
+He lifted the bow.
 
-His chief official approached. He did not carry the folded announcement openly. He kept it beneath a ceremonial cloth, as though shame could be disguised as respect.
+There was considerable applause when he drew the string fully back. Several of the preceding contestants had failed to accomplish even that.
 
-“Maharaja,” he said quietly.
+His first arrow struck the wooden frame.
 
-Drupada looked towards the royal gate. No one stood there.
+He studied the reflection, adjusted his position and tried again.
 
-He looked at his daughter. She was watching him with an expression he could not read. He had made promises to her without saying them aloud. He had promised that her beauty would have a purpose, that her marriage would be splendid, that her future would justify the long years of preparation. Now the future seemed to have contracted to a piece of paper beneath a cloth.
+The second arrow passed through the opening but missed the fish.
 
-He thought of Drona. He saw again the face of the friend he had rejected and the victorious teacher who had later stood over him. He remembered Arjuna, younger then, holding himself with the stillness of a boy who had learned not to waste movement. Drupada had hated the pupil because he belonged to Drona. He had wanted the pupil because he belonged to Drona.
+His expression changed.
 
-And he had built this contest out of the memory of that defeat.
+He had the strength to hold the bow. He had the knowledge to understand the challenge. What he could not find was the relationship between the movement in the water and the movement above him.
 
-“Bring it,” he told the official.
+He attempted another arrow.
 
-The official moved nearer.
+It struck the frame.
 
-Drupada reached for the announcement.
+He lowered the bow.
+
+For a moment he looked at the apparatus with an expression of genuine irritation. Then he laughed, acknowledged the applause of his followers and returned to his place.
+
+As he passed the king of Anga, he touched him on the shoulder.
+
+“Now show them.”
+
+Karna smiled.
+
+The attendants removed the arrows, examined the mounting and waited until the wheel had resumed its proper movement.
+
+Dhrishtadyumna called the name of the final royal contestant.
+
+Karna, king of Anga.
+
+Shyama sat forward.
+
+He approached the bow without the theatrical gestures that had accompanied so many of the earlier attempts. He lifted it, tested the string and examined the reflection.
+
+Something in the manner of his preparation caused Krishna to become more attentive.
+
+Karna did not look at the fish.
+
+He studied its movement in the water, following it through several complete revolutions.
+
+Then he placed his feet.
+
+Drupada felt a sudden discomfort.
+
+He had seen men prepare to shoot throughout the morning. He had not seen anyone prepare quite like this.
+
+The first arrow passed through the opening and struck the painted eye of the fish.
+
+For a moment the assembly seemed unable to understand what it had witnessed.
+
+Then the sound came.
+
+Karna did not look up.
+
+He took the second arrow.
+
+It passed through the opening and struck the fish so close to the first that the two shafts appeared, from the royal terraces, to emerge from the same point.
+
+Duryodhana was on his feet.
+
+Shyama clapped her hands.
+
+Drupada felt the blood leave his face.
+
+The third arrow followed.
+
+It struck beside the painted eye.
+
+Three arrows stood together in the turning fish.
+
+The enclosure erupted.
+
+Men rose from their seats. The princes of the Kuru household shouted their encouragement. Duryodhana lifted both arms above his head.
+
+Karna looked towards him.
+
+It was only a moment.
+
+He smiled.
+
+Duryodhana shouted something which disappeared into the noise of the assembly.
+
+Karna laughed.
+
+Shyama found herself laughing with him.
+
+She was already imagining the moment when he would approach her. She wondered what he would say. She wondered whether he would smile at her as beautifully as he had smiled at his friend.
+
+Karna returned his attention to the water.
+
+He took the fourth arrow.
+
+The bow rose.
+
+The string came back.
+
+The arrow passed through the opening.
+
+And missed the fish.
+
+The sound of the crowd changed.
+
+Karna remained standing with the bow in his hand.
+
+He stared at the reflection.
+
+For the first time since he had entered the enclosure, his expression revealed what he was thinking.
+
+He had missed.
+
+He took the final arrow.
+
+He knew that it could no longer win him the contest. But he wanted it to strike. He wanted to leave the enclosure having demonstrated that the fourth arrow had been an accident.
+
+He drew.
+
+Released.
+
+The arrow struck the edge of the opening and fell.
+
+Karna lowered the bow.
+
+Above him, the three successful arrows continued their revolutions.
+
+Nobody else that morning had accomplished what he had accomplished.
+
+He looked towards Duryodhana.
+
+His friend was still standing.
+
+Karna returned the bow to its supports and walked back towards the royal terraces.
+
+Duryodhana went down to meet him.
+
+He placed an arm around his shoulders.
+
+Shyama watched them.
+
+She had wanted the fourth arrow to strike.
+
+She had wanted the fifth to strike even after she knew it no longer mattered.
+
+She felt a peculiar sadness watching the man leave.
+
+Three arrows.
+
+He had been so close.
 
 ***
 
@@ -677,6 +895,40 @@ Arjuna had asked what he should do then.
 ***
 
 *Kampilya*
+
+The attendants had received no instructions to conclude the competition.
+
+They entered the enclosure as they had done after every preceding attempt, removed Karna's three arrows, examined the mounting and restored the apparatus to its original condition. Five fresh arrows were placed beside the bow.
+
+Everything was ready for the next contestant.
+
+Except that there was no next contestant.
+
+Every prince who had presented himself had attempted the challenge. Karna alone had come close, and even he had failed.
+
+Drupada looked once more towards the unoccupied seats in the royal enclosure. They had remained empty throughout the morning.
+
+His eyes returned to the entrance through which the royal guests had arrived.
+
+Nobody was coming.
+
+Above the basin, the fish continued to turn. He had once loved that sound. It was the sound of a problem being made precise, of a world obeying the design of a mind. Now it sounded like a wheel turning in an empty house.
+
+His chief official approached. He did not carry the folded announcement openly. He kept it beneath a ceremonial cloth, as though shame could be disguised as respect.
+
+“Maharaja,” he said quietly.
+
+Drupada looked towards the royal gate. No one stood there.
+
+He looked at his daughter. She was watching him with an expression he could not read. He had made promises to her without saying them aloud. He had promised that her beauty would have a purpose, that her marriage would be splendid, that her future would justify the long years of preparation. Now the future seemed to have contracted to a piece of paper beneath a cloth.
+
+He thought of Drona. He saw again the face of the friend he had rejected and the victorious teacher who had later stood over him. He remembered Arjuna, younger then, holding himself with the stillness of a boy who had learned not to waste movement. Drupada had hated the pupil because he belonged to Drona. He had wanted the pupil because he belonged to Drona.
+
+And he had built this contest out of the memory of that defeat.
+
+“Bring it,” he told the official.
+
+The official moved nearer.
 
 Drupada's fingers touched the folded announcement.
 
