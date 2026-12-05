@@ -1,3 +1,9 @@
 # Sovereignty of Desire
 
-Upload the contents of this folder to the root of a GitHub repository named `sovereignty-of-desire`. Enable Pages from main / root. Fonts load from Google Fonts; fallback fonts are included in CSS. No build step. The social image URL assumes kpnovix-max.github.io/sovereignty-of-desire/. Change it if hosting elsewhere.
+A complete fictional novel by KP.
+
+*Before the blood of thousands, there were the desires of a few.*
+
+Read the novel at https://kpnovix-max.github.io/sovereignty-of-desire/.
+
+The static site contains all ten chapters. GitHub Pages serves `main` / root; no build step is required. Fonts load from Google Fonts with local fallbacks.

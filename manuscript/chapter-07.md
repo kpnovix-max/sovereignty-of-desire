@@ -1301,7 +1301,7 @@ Draupadi looked at the house.
 
 It was smaller than the chamber in which she had been dressed that morning. There were no carved pillars, no channels of running water, no women waiting to take her bundle. She could see a piece of cloth hanging in the shade and the edge of a low roof beyond it.
 
-For an instant she thought of the house she had dreamed of, with its lovely rooms and its visitors and the doors she had opened so gladly. She had been rather proud of that house. She would have liked to show it to these men.
+For an instant she thought of the house she had dreamed of, with its lovely rooms and its visitors and the windows she had opened so gladly. She had been rather proud of that house. She would have liked to show it to these men.
 
 Then she looked at the five brothers standing around her.
 
